@@ -10,6 +10,7 @@
       - Exception: tests MUST follow AAA pattern with empty lines separating Arrange, Act, Assert sections.
   - Imports always at the top of the file.
 - Never create new md files to explain things you could explain on chat.
+- Rules, skills, requirements and docs describe what the system and agents do now. Do not write clarifications about behavior that was removed or replaced ("the database never changes X", "no longer", "replaces Y", "we used to"); git history keeps that. When something changes, rewrite the line to the new state.
 - Keep responses concise, don't waste tokens unnecessarily, unless explicitly requested to.
 - Take as much advantage of line width when using dicts and lists. Example:
     ```

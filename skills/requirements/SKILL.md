@@ -23,4 +23,4 @@ Implement the changes, referencing the `REQ-XXX` id in the commit message and PR
 
 ## Discard a requirement
 
-Move the entry to `## Discarded` with the reason provided.
+Remove the entry and record it with the `out-of-scope` skill, with the reason provided.

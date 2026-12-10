@@ -11,9 +11,10 @@ Working with Claude Code across multiple repositories, the same setup kept getti
 - `CLAUDE.md` at the repo root holds the base conventions loaded into every project's context.
 - Plugin root `CLAUDE.md` files are not auto-loaded. Each tool has a session-start hook that injects this file.
 - A project's own `CLAUDE.md`, if it has one, still loads normally on top of this. The plugin's conventions act as a base template, not a replacement.
-- Multi-step procedures live in `skills/`. `skills/requirements/` manages a project's `REQUIREMENTS.md`: creating it from a template when missing, and listing, adding, refining, implementing, or discarding requirements.
-- `skills/out-of-scope/` records rejected ideas in a project's `.out-of-scope/` directory and checks new ideas against them.
-- `skills/writing-for-agents/`, `skills/retro/`, `skills/handoff/`, `skills/wizard/`, `skills/chief-of-staff/` and `skills/domain-modeling/` come from [mattpocock/skills](https://github.com/mattpocock/skills), with small adaptations. `THIRD-PARTY-NOTICES.md` lists them and carries their MIT license.
+- Multi-step procedures live in `skills/`. `skills/requirements/` manages a project's `REQUIREMENTS.md`: creating it from a template when missing, and listing, adding, refining, implementing, or discarding requirements. Discarded requirements go to `.out-of-scope/`.
+- `skills/out-of-scope/` records rejected ideas and requirements in a project's `.out-of-scope/` directory and checks new ideas against them.
+- `skills/ask-matt/` routes to the right skill for a situation.
+- `skills/ask-matt/`, `skills/writing-for-agents/`, `skills/retro/`, `skills/handoff/`, `skills/wizard/`, `skills/chief-of-staff/` and `skills/domain-modeling/` come from [mattpocock/skills](https://github.com/mattpocock/skills), with small adaptations. `THIRD-PARTY-NOTICES.md` lists them and carries their MIT license.
 - Nothing here edits the host repository's `CLAUDE.md` or `AGENTS.md`.
 
 ## Claude Code

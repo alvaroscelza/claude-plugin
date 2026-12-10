@@ -1,11 +1,11 @@
 ---
 name: out-of-scope
-description: Record and check rejected ideas in `.out-of-scope/`. Use when an idea, feature or change is rejected, or before proposing or accepting one that may have been rejected before.
+description: Record and check rejected ideas in `.out-of-scope/`. Use when an idea, feature, change or requirement is rejected, or before proposing or accepting one that may have been rejected before.
 ---
 
 The `.out-of-scope/` directory at the repo root keeps one file per rejected **concept**, so the reasoning survives and the same idea is not discussed again.
 
-If the project has a `REQUIREMENTS.md`, a discarded requirement goes to its `## Discarded` section through the `requirements` skill. `.out-of-scope/` holds rejected ideas that never became requirements.
+It is the only place rejections live: a discarded requirement from `REQUIREMENTS.md` is recorded here too.
 
 ## Check
 

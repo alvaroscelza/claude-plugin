@@ -2,6 +2,7 @@
 
 The following skills are copied, with small adaptations, from [mattpocock/skills](https://github.com/mattpocock/skills) at commit `de544d8`:
 
+- `skills/ask-matt/` from `skills/engineering/ask-matt/`
 - `skills/writing-for-agents/` from `skills/productivity/writing-for-agents/`
 - `skills/retro/` from `skills/engineering/retro/`
 - `skills/handoff/` from `skills/productivity/handoff/`

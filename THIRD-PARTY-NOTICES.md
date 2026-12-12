@@ -2,12 +2,8 @@
 
 The following skills are copied, with small adaptations, from [mattpocock/skills](https://github.com/mattpocock/skills) at commit `de544d8`:
 
-<<<<<<< HEAD
-=======
-- `skills/ask-matt/` from `skills/engineering/ask-matt/`
 - `skills/grilling/` from `skills/productivity/grilling/`
 - `skills/grill-with-docs/` from `skills/engineering/grill-with-docs/`
->>>>>>> claude/copy-matt-pocock-skills
 - `skills/writing-for-agents/` from `skills/productivity/writing-for-agents/`
 - `skills/retro/` from `skills/engineering/retro/`
 - `skills/handoff/` from `skills/productivity/handoff/`

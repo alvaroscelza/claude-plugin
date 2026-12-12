@@ -6,7 +6,6 @@ The following skills are copied, with small adaptations, from [mattpocock/skills
 - `skills/retro/` from `skills/engineering/retro/`
 - `skills/handoff/` from `skills/productivity/handoff/`
 - `skills/wizard/` from `skills/engineering/wizard/`
-- `skills/chief-of-staff/` from `skills/in-progress/chief-of-staff/`
 - `skills/domain-modeling/` from `skills/engineering/domain-modeling/`
 - `skills/out-of-scope/SKILL.md`, rewritten from `skills/engineering/triage/OUT-OF-SCOPE.md`
 

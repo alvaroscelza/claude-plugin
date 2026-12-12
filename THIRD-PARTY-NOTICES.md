@@ -2,8 +2,7 @@
 
 The following skills are copied, with small adaptations, from [mattpocock/skills](https://github.com/mattpocock/skills) at commit `de544d8`:
 
-- `skills/grilling/` from `skills/productivity/grilling/`
-- `skills/grill-with-docs/` from `skills/engineering/grill-with-docs/`
+- `skills/grill-with-docs/` from `skills/engineering/grill-with-docs/`, with `skills/productivity/grilling/` merged into it
 - `skills/requirements/SKILL.md`: the functional requirement format, adapted from `skills/engineering/to-spec/`
 - `skills/writing-for-agents/` from `skills/productivity/writing-for-agents/`
 - `skills/retro/` from `skills/engineering/retro/`

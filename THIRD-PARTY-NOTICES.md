@@ -5,6 +5,7 @@ The following skills are copied from [mattpocock/skills](https://github.com/matt
 - `skills/ask-matt/` from `skills/engineering/ask-matt/`
 - `skills/grilling/` from `skills/productivity/grilling/`
 - `skills/grill-with-docs/` from `skills/engineering/grill-with-docs/`
+- `skills/to-spec/` from `skills/engineering/to-spec/`
 - `skills/writing-for-agents/` from `skills/productivity/writing-for-agents/`
 - `skills/retro/` from `skills/engineering/retro/`
 - `skills/handoff/` from `skills/productivity/handoff/`

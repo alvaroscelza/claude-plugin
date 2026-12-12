@@ -5,7 +5,7 @@ description: Record and check rejected ideas in `.out-of-scope/`. Use when an id
 
 The `.out-of-scope/` directory at the repo root keeps one file per rejected **concept**, so the reasoning survives and the same idea is not discussed again.
 
-It is the only place rejections live: a discarded requirement from `REQUIREMENTS.md` is recorded here too.
+It is the only place rejections live: a discarded requirement from `documentation/REQUIREMENTS.md` is recorded here too.
 
 ## Check
 

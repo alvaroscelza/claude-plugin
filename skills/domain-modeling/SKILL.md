@@ -1,6 +1,6 @@
 ---
 name: domain-modeling
-description: Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.
+description: Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing `documentation/GLOSSARY.md`, or recording or editing an ADR.
 ---
 
 # Domain Modeling
@@ -13,31 +13,34 @@ Most repos have a single [bounded context](https://martinfowler.com/bliki/Bounde
 
 ```
 /
-├── GLOSSARY.md
-├── docs/
+├── documentation/
+│   ├── GLOSSARY.md
+│   ├── REQUIREMENTS.md
 │   └── adr/
 │       ├── 0001-event-sourced-orders.md
 │       └── 0002-postgres-for-write-model.md
 └── src/
 ```
 
-If a `GLOSSARY-MAP.md` exists at the root, the repo has multiple contexts. The map points to where each one lives:
+If `documentation/GLOSSARY-MAP.md` exists, the repo has multiple contexts. The map points to where each one lives:
 
 ```
 /
-├── GLOSSARY-MAP.md
-├── docs/
+├── documentation/
+│   ├── GLOSSARY-MAP.md
 │   └── adr/                          ← system-wide decisions
 ├── src/
 │   ├── ordering/
-│   │   ├── GLOSSARY.md
-│   │   └── docs/adr/                 ← context-specific decisions
+│   │   └── documentation/
+│   │       ├── GLOSSARY.md
+│   │       └── adr/                  ← context-specific decisions
 │   └── billing/
-│       ├── GLOSSARY.md
-│       └── docs/adr/
+│       └── documentation/
+│           ├── GLOSSARY.md
+│           └── adr/
 ```
 
-Create files lazily: only when you have something to write. If no `GLOSSARY.md` exists, create one when the first term is resolved. If no `docs/adr/` exists, create it when the first ADR is needed.
+Create files lazily: only when you have something to write. If no `documentation/GLOSSARY.md` exists, create one when the first term is resolved. If no `documentation/adr/` exists, create it when the first ADR is needed.
 
 ## During the session
 

@@ -26,7 +26,7 @@
 - Always commit and push every change to the branch being worked on. Never leave anything uncommitted or unpushed in the local environment.
 
 ## Requirements Management
-Requirements must be managed in a `REQUIREMENTS.md` file at the project root. Create it if it doesn't exist, and use the corresponding skill to maintain it.
+Requirements must be managed in `documentation/REQUIREMENTS.md`. Create it if it doesn't exist, and use the corresponding skill to maintain it.
 
 ## Pull requests
 - Never close developers comments when answering them, the developer must be able to see them open, see your answer and choose whether they want to close it or not.

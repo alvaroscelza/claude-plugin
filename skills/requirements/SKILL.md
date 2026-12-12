@@ -1,13 +1,13 @@
 ---
 name: requirements
-description: Manage project requirements tracked in REQUIREMENTS.md at the repo root. Use when the user asks what requirements are pending, wants to add, refine, implement, or discard a requirement, or mentions REQ-XXX ids, features, tasks, or roadmap items.
+description: Manage project requirements tracked in `documentation/REQUIREMENTS.md`. Use when the user asks what requirements are pending, wants to add, refine, implement, or discard a requirement, or mentions REQ-XXX ids, features, tasks, or roadmap items.
 ---
 
-Requirements live in `REQUIREMENTS.md` at the project root. If it doesn't exist yet, create it using [template.md](template.md).
+Requirements live in `documentation/REQUIREMENTS.md`. If it doesn't exist yet, create it using [template.md](template.md).
 
 ## List pending requirements
 
-Read `REQUIREMENTS.md` and list all entries under `## Pending` with their status and description.
+Read `documentation/REQUIREMENTS.md` and list all entries under `## Pending` with their status and description.
 
 ## Add a new requirement
 

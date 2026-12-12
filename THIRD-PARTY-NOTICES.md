@@ -1,17 +1,15 @@
 # Third-party notices
 
-The following skills are copied from [mattpocock/skills](https://github.com/mattpocock/skills) at commit `de544d8`:
+The following skills are copied, with small adaptations, from [mattpocock/skills](https://github.com/mattpocock/skills) at commit `de544d8`:
 
-- `skills/ask-matt/` from `skills/engineering/ask-matt/`
-- `skills/grilling/` from `skills/productivity/grilling/`
-- `skills/grill-with-docs/` from `skills/engineering/grill-with-docs/`
-- `skills/to-spec/` from `skills/engineering/to-spec/`
+- `skills/grill-with-docs/` from `skills/engineering/grill-with-docs/`, with `skills/productivity/grilling/` merged into it
+- `skills/requirements/SKILL.md`: the functional requirement format, adapted from `skills/engineering/to-spec/`
 - `skills/writing-for-agents/` from `skills/productivity/writing-for-agents/`
 - `skills/retro/` from `skills/engineering/retro/`
 - `skills/handoff/` from `skills/productivity/handoff/`
 - `skills/wizard/` from `skills/engineering/wizard/`
 - `skills/domain-modeling/` from `skills/engineering/domain-modeling/`
-- `skills/out-of-scope/OUT-OF-SCOPE.md` from `skills/engineering/triage/OUT-OF-SCOPE.md`
+- `skills/out-of-scope/SKILL.md`, rewritten from `skills/engineering/triage/OUT-OF-SCOPE.md`
 
 They are distributed under the following license:
 

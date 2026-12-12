@@ -14,8 +14,9 @@ Working with Claude Code across multiple repositories, the same setup kept getti
 - Multi-step procedures live in `skills/`. `skills/requirements/` manages a project's `documentation/REQUIREMENTS.md`: creating it from a template when missing, and listing, adding, refining, implementing, or discarding requirements. Discarded requirements go to `.out-of-scope/`.
 - `skills/out-of-scope/` records rejected ideas and requirements in a project's `.out-of-scope/` directory and checks new ideas against them.
 - `skills/domain-modeling/` keeps a project's `documentation/GLOSSARY.md` and its decision records in `documentation/adr/`.
+- `skills/grill-with-docs/` interviews you about a plan in rounds, with `skills/grilling/`, until every decision is made, and records requirements, glossary terms and ADRs as they are settled.
 - `skills/list-skills/` lists every installed skill and command with its description, including user-only ones.
-- `skills/writing-for-agents/`, `skills/retro/`, `skills/handoff/`, `skills/wizard/` and `skills/domain-modeling/` come from [mattpocock/skills](https://github.com/mattpocock/skills), with small adaptations. `THIRD-PARTY-NOTICES.md` lists them and carries their MIT license.
+- `skills/grilling/`, `skills/grill-with-docs/`, `skills/writing-for-agents/`, `skills/retro/`, `skills/handoff/`, `skills/wizard/` and `skills/domain-modeling/` come from [mattpocock/skills](https://github.com/mattpocock/skills), with small adaptations. `THIRD-PARTY-NOTICES.md` lists them and carries their MIT license.
 - Nothing here edits the host repository's `CLAUDE.md` or `AGENTS.md`.
 
 ## Claude Code

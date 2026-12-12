@@ -4,6 +4,7 @@ The following skills are copied, with small adaptations, from [mattpocock/skills
 
 - `skills/grilling/` from `skills/productivity/grilling/`
 - `skills/grill-with-docs/` from `skills/engineering/grill-with-docs/`
+- `skills/to-spec/` from `skills/engineering/to-spec/`
 - `skills/writing-for-agents/` from `skills/productivity/writing-for-agents/`
 - `skills/retro/` from `skills/engineering/retro/`
 - `skills/handoff/` from `skills/productivity/handoff/`

@@ -7,7 +7,6 @@ The following skills are copied from [mattpocock/skills](https://github.com/matt
 - `skills/retro/` from `skills/engineering/retro/`
 - `skills/handoff/` from `skills/productivity/handoff/`
 - `skills/wizard/` from `skills/engineering/wizard/`
-- `skills/chief-of-staff/` from `skills/in-progress/chief-of-staff/`
 - `skills/domain-modeling/` from `skills/engineering/domain-modeling/`
 - `skills/out-of-scope/OUT-OF-SCOPE.md` from `skills/engineering/triage/OUT-OF-SCOPE.md`
 

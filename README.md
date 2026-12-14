@@ -16,7 +16,7 @@ Working with Claude Code across multiple repositories, the same setup kept getti
 - `skills/domain-modeling/` keeps a project's `documentation/GLOSSARY.md` and its decision records in `documentation/adr/`.
 - `skills/grill-with-docs/` interviews you about a plan in rounds until every decision is made, and records functional and non-functional requirements, glossary terms, ADRs and rejections as they are settled.
 - `skills/list-skills/` lists every installed skill and command with its description, including user-only ones.
-- `skills/grill-with-docs/`, `skills/writing-for-agents/`, `skills/retro/`, `skills/handoff/`, `skills/wizard/` and `skills/domain-modeling/` come from [mattpocock/skills](https://github.com/mattpocock/skills), with small adaptations. `THIRD-PARTY-NOTICES.md` lists them and carries their MIT license.
+- `skills/grill-with-docs/`, `skills/writing-for-agents/`, `skills/retro/`, `skills/wizard/` and `skills/domain-modeling/` come from [mattpocock/skills](https://github.com/mattpocock/skills), with small adaptations. `THIRD-PARTY-NOTICES.md` lists them and carries their MIT license.
 - Nothing here edits the host repository's `CLAUDE.md` or `AGENTS.md`.
 
 ## Claude Code

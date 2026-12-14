@@ -9,6 +9,8 @@ The following skills are copied from [mattpocock/skills](https://github.com/matt
 - `skills/writing-for-agents/` from `skills/productivity/writing-for-agents/`
 - `skills/retro/` from `skills/engineering/retro/`
 - `skills/wizard/` from `skills/engineering/wizard/`
+- `skills/prototype/` from `skills/engineering/prototype/`
+- `skills/pr/` from `skills/engineering/pr/` (its Summary section comes from Dex Horthy's `show-me`, see `skills/pr/CREDITS.md`)
 - `skills/domain-modeling/` from `skills/engineering/domain-modeling/`
 - `skills/out-of-scope/OUT-OF-SCOPE.md` from `skills/engineering/triage/OUT-OF-SCOPE.md`
 

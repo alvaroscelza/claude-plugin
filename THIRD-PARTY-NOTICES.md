@@ -6,7 +6,7 @@ The following skills are copied, with small adaptations, from [mattpocock/skills
 - `skills/requirements/SKILL.md`: the functional requirement format, adapted from `skills/engineering/to-spec/`
 - `skills/writing-for-agents/` from `skills/productivity/writing-for-agents/`
 - `skills/retro/` from `skills/engineering/retro/`
-- `skills/wizard/` from `skills/engineering/wizard/`
+- `skills/wizard/SKILL.md`, rewritten from `skills/engineering/wizard/`
 - `skills/tdd/` from `skills/engineering/tdd/`
 - `skills/prototype/` from `skills/engineering/prototype/`
 - `skills/pr/` from `skills/engineering/pr/` (its Summary section comes from Dex Horthy's `show-me`, see `skills/pr/CREDITS.md`)

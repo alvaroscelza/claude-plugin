@@ -17,6 +17,7 @@ Working with Claude Code across multiple repositories, the same setup kept getti
 - `skills/grill-with-docs/` interviews you about a plan in rounds until every decision is made, and records functional and non-functional requirements, glossary terms, ADRs and rejections as they are settled.
 - `skills/list-skills/` lists every installed skill and command with its description, including user-only ones.
 - `skills/prototype/` builds throwaway code to answer a design question about logic or UI.
+- `skills/wizard/` guides you through steps only you can do (dashboards, accounts, secrets) as a short numbered list.
 - `skills/tdd/` guides test-first development: what a good test is, where it goes and how to mock.
 - `skills/pr/` is the template for PR descriptions: summary, evidence and merge danger.
 - `skills/grill-with-docs/`, `skills/prototype/`, `skills/pr/`, `skills/tdd/`, `skills/writing-for-agents/`, `skills/retro/`, `skills/wizard/` and `skills/domain-modeling/` come from [mattpocock/skills](https://github.com/mattpocock/skills), with small adaptations. `THIRD-PARTY-NOTICES.md` lists them and carries their MIT license.

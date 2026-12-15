@@ -16,6 +16,7 @@ Most repos have a single [bounded context](https://martinfowler.com/bliki/Bounde
 ├── documentation/
 │   ├── GLOSSARY.md
 │   ├── REQUIREMENTS.md
+│   ├── out-of-scope/
 │   └── adr/
 │       ├── 0001-event-sourced-orders.md
 │       └── 0002-postgres-for-write-model.md

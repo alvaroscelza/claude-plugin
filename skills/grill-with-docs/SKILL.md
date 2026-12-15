@@ -38,4 +38,4 @@ Record each answer the moment the user settles it, where it belongs:
 - A quality it must have: a non-functional requirement in `documentation/REQUIREMENTS.md`.
 - A term: `documentation/GLOSSARY.md`.
 - An architectural decision: an ADR in `documentation/adr/`, naming the non-functional requirement it serves.
-- Something rejected: `.out-of-scope/`.
+- Something rejected: `documentation/out-of-scope/`.

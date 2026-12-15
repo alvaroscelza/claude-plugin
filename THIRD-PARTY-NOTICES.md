@@ -5,7 +5,7 @@ The following skills are copied, with small adaptations, from [mattpocock/skills
 - `skills/grill-with-docs/` from `skills/engineering/grill-with-docs/`, with `skills/productivity/grilling/` merged into it
 - `skills/requirements/SKILL.md`: the functional requirement format, adapted from `skills/engineering/to-spec/`
 - `skills/writing-for-agents/` from `skills/productivity/writing-for-agents/`
-- `skills/retro/` from `skills/engineering/retro/`
+- `skills/retro/` from `skills/engineering/retro/`, adapted to the current session and this plugin's files
 - `skills/wizard/SKILL.md`, rewritten from `skills/engineering/wizard/`
 - `skills/tdd/` from `skills/engineering/tdd/`
 - `skills/prototype/` from `skills/engineering/prototype/`

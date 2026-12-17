@@ -4,35 +4,29 @@ description: A relentless interview to sharpen a plan or design, which records f
 disable-model-invocation: true
 ---
 
-Interview the user relentlessly until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it.
-
-Work the tree in **rounds**. The **frontier** is every decision whose prerequisites are already settled: the questions you can ask _now_ without guessing at answers you haven't heard yet. Ask the whole frontier in one round: number each question and give your recommended answer. Then wait for the user's answers before the next round.
-
-Format a round like so:
-
-```
-❓ **Q1** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
-
-➡️ <your recommended answer>
-
----
-
-❓ **Q2** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
-
-➡️ <your recommended answer>
-```
-
-Word each question so "yes" accepts your recommended answer.
-
-Each round the user answers reshapes the tree: settled decisions push the frontier outward and unblock questions that depended on them. Recompute the frontier and ask the next round. A question whose answer depends on another question still open in this round belongs to a _later_ round, not this one.
-
-Finding _facts_ is your job, never the user's. When a frontier question needs a fact from the environment (filesystem, tools, etc.), dispatch a sub-agent with a fresh context window to find it; don't ask the user for anything you could look up yourself. The _decisions_ are the user's: put each to them and wait.
-
-The session is done when the frontier is empty: every branch of the design tree visited, every fact looked up, nothing left silently assumed. Do not act on it until the user confirms you have reached a shared understanding.
+Interview the user relentlessly until you reach a shared understanding. Map the plan as a **design tree**: each decision branches into the decisions that depend on it.
 
 Call the Skill tool three times, for "domain-modeling", "requirements" and "out-of-scope".
 
-Record each answer the moment the user settles it, where it belongs:
+## Rounds
+
+The **frontier** is every open decision whose prerequisites are settled. Each round, ask the whole frontier, numbered, each with your recommended answer, worded so "yes" accepts it. Then wait.
+
+```
+❓ **Q1** - **<title>**: <question, with options if any>
+
+➡️ <recommended answer>
+```
+
+A question that depends on another one still open goes to a later round. After each round, recompute the frontier.
+
+Look up facts yourself (code, files, tools), with a sub-agent when it takes digging; ask the user only for decisions.
+
+The interview ends when the frontier is empty: every branch visited, every fact checked, nothing assumed. Act on it only after the user confirms.
+
+## Record as you go
+
+Record each answer the moment the user settles it:
 
 - What the system does: a functional requirement in `documentation/REQUIREMENTS.md`.
 - A quality it must have: a non-functional requirement in `documentation/REQUIREMENTS.md`.

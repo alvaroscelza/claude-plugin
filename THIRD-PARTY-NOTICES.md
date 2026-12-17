@@ -1,6 +1,6 @@
 # Third-party notices
 
-The following skills are copied, with small adaptations, from [mattpocock/skills](https://github.com/mattpocock/skills) at commit `de544d8`:
+The following skills are adapted and condensed from [mattpocock/skills](https://github.com/mattpocock/skills) at commit `de544d8`:
 
 - `skills/grill-with-docs/` from `skills/engineering/grill-with-docs/`, with `skills/productivity/grilling/` merged into it
 - `skills/requirements/SKILL.md`: the functional requirement format, adapted from `skills/engineering/to-spec/`

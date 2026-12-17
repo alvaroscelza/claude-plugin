@@ -1,61 +1,38 @@
-# GLOSSARY.md Format
-
-## Structure
+# GLOSSARY.md format
 
 ```md
-# {Context Name}
+# {Context name}
 
-{One or two sentence description of what this context is and why it exists.}
+{One or two sentences: what this context is and why it exists.}
 
 ## Language
-
-**Order**:
-{A one or two sentence description of the term}
-_Avoid_: Purchase, transaction
 
 **Invoice**:
 A request for payment for an **Order**, sent to its **Customer** after delivery.
 _Avoid_: Bill, payment request
-
-**Customer**:
-A person or organization that places an **Order**.
-_Avoid_: Client, buyer, account
 ```
 
-## Rules
+- When several words name one concept, pick one and list the rest under `_Avoid_`.
+- One or two sentences per term: what it is, not what it does.
+- Bold other glossary terms inside a definition.
+- Only terms specific to this project. General programming concepts (timeouts, error types) don't belong.
+- Group terms under subheadings when clusters emerge.
 
-- **Be opinionated.** When multiple words exist for the same concept, pick the best one and list the others under `_Avoid_`.
-- **Keep definitions tight.** One or two sentences max. Define what it IS, not what it does.
-- **Bold other glossary terms inside a definition.** When a definition mentions another term, write it as `**Order**`, and let the sentence around it say how the two relate.
-- **Only include terms specific to this project's context.** General programming concepts (timeouts, error types, utility patterns) don't belong even if the project uses them extensively. Before adding a term, ask: is this a concept unique to this context, or a general programming concept? Only the former belongs.
-- **Group terms under subheadings** when natural clusters emerge. If all terms belong to a single cohesive area, a flat list is fine.
+## Several contexts
 
-## Single vs multi-context repos
-
-**Single context (most repos):** One `documentation/GLOSSARY.md`.
-
-**Multiple contexts:** A `documentation/GLOSSARY-MAP.md` lists the contexts, where they live, and how they relate to each other:
+A large repo can split into contexts with their own vocabulary, each with `src/<context>/documentation/GLOSSARY.md` and `adr/`. Then `documentation/GLOSSARY-MAP.md` lists them and how they relate, and `documentation/adr/` keeps the system-wide decisions:
 
 ```md
-# Glossary Map
+# Glossary map
 
 ## Contexts
 
 - [Ordering](../src/ordering/documentation/GLOSSARY.md): receives and tracks customer orders
 - [Billing](../src/billing/documentation/GLOSSARY.md): generates invoices and processes payments
-- [Fulfillment](../src/fulfillment/documentation/GLOSSARY.md): manages warehouse picking and shipping
 
 ## Relationships
 
-- **Ordering → Fulfillment**: Ordering emits `OrderPlaced` events; Fulfillment consumes them to start picking
-- **Fulfillment → Billing**: Fulfillment emits `ShipmentDispatched` events; Billing consumes them to generate invoices
-- **Ordering ↔ Billing**: Shared types for `CustomerId` and `Money`
+- **Ordering → Billing**: Ordering emits `OrderShipped`; Billing consumes it to invoice
 ```
 
-The skill infers which structure applies:
-
-- If `documentation/GLOSSARY-MAP.md` exists, read it to find contexts
-- If only `documentation/GLOSSARY.md` exists, single context
-- If neither exists, create `documentation/GLOSSARY.md` lazily when the first term is resolved
-
-When multiple contexts exist, infer which one the current topic relates to. If unclear, ask.
+Read the map first and open only the context the topic belongs to. If unclear, ask.

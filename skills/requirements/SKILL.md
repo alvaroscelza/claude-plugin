@@ -11,7 +11,7 @@ Read `documentation/REQUIREMENTS.md` and list all entries under `## Pending` wit
 
 ## Add a new requirement
 
-Append under `## Pending` with the next `REQ-XXX` number and status `pending`, then ask clarifying questions to define acceptance criteria. Use the project's glossary terms.
+First run the check of the `out-of-scope` skill. Then append under `## Pending` with the next `REQ-XXX` number and status `pending`, then ask clarifying questions to define acceptance criteria. Use the project's glossary terms.
 
 Each requirement is either:
 

@@ -11,7 +11,17 @@ Working with Claude Code across multiple repositories, the same setup kept getti
 - `CLAUDE.md` at the repo root holds the base conventions loaded into every project's context.
 - Plugin root `CLAUDE.md` files are not auto-loaded. Each tool has a session-start hook that injects this file.
 - A project's own `CLAUDE.md`, if it has one, still loads normally on top of this. The plugin's conventions act as a base template, not a replacement.
-- Multi-step procedures live in `skills/`. `skills/requirements/` manages a project's `REQUIREMENTS.md`: creating it from a template when missing, and listing, adding, refining, implementing, or discarding requirements.
+- Multi-step procedures live in `skills/`. `skills/requirements/` manages a project's `documentation/REQUIREMENTS.md`: creating it from a template when missing, and listing, adding, refining, implementing, or discarding requirements. Discarded requirements go to `documentation/out-of-scope/`.
+- `skills/out-of-scope/` records rejected ideas and requirements in a project's `documentation/out-of-scope/` directory and checks new ideas against them.
+- `skills/domain-modeling/` keeps a project's `documentation/GLOSSARY.md` and its decision records in `documentation/adr/`.
+- `skills/grill-with-docs/` interviews you about a plan in rounds until every decision is made, and records functional and non-functional requirements, glossary terms, ADRs and rejections as they are settled.
+- `skills/list-skills/` lists every installed skill and command with its description, including user-only ones.
+- `skills/prototype/` builds throwaway code to answer a design question about logic or UI.
+- `skills/retro/` reviews the current session and proposes rules, checks, pointers or skill fixes so the next one goes better.
+- `skills/wizard/` guides you through steps only you can do (dashboards, accounts, secrets) as a short numbered list.
+- `skills/tdd/` guides test-driven development: the red-green-refactor loop, what a good test is, where it goes and how to mock.
+- `skills/pr/` is the template for PR descriptions: summary, evidence and merge danger.
+- `skills/grill-with-docs/`, `skills/prototype/`, `skills/pr/`, `skills/tdd/`, `skills/writing-for-agents/`, `skills/retro/`, `skills/wizard/` and `skills/domain-modeling/` are adapted and condensed from [mattpocock/skills](https://github.com/mattpocock/skills).
 - Nothing here edits the host repository's `CLAUDE.md` or `AGENTS.md`.
 
 ## Claude Code

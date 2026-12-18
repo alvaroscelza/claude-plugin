@@ -5,5 +5,3 @@ This file is the source of truth for project requirements. AI agents must read i
 ## Pending
 
 ## Implemented
-
-## Discarded

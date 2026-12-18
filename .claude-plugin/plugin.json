@@ -1,6 +1,6 @@
 {
     "name": "claude-plugin",
-    "description": "Personal Claude Code plugin bundling reusable conventions, commands, agents and hooks across projects.",
+    "description": "Personal Claude Code plugin bundling reusable conventions, skills and hooks across projects.",
     "author": {
         "name": "Alvaro Scelza",
         "email": "alvaroscelza@gmail.com",

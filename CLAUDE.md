@@ -9,6 +9,7 @@
       - Don't use inside: method/function bodies (if needed, extract helper methods to respect SRP).
       - Exception: tests MUST follow AAA pattern with empty lines separating Arrange, Act, Assert sections.
   - Imports always at the top of the file.
+- Build features and fix bugs with TDD (`tdd` skill): one failing test, the minimum code to pass it, refactor, repeat.
 - Never create new md files to explain things you could explain on chat.
 - Rules, skills, requirements and docs describe what the system and agents do now. Do not write clarifications about behavior that was removed or replaced ("the database never changes X", "no longer", "replaces Y", "we used to"); git history keeps that. When something changes, rewrite the line to the new state.
 - Keep responses concise, don't waste tokens unnecessarily, unless explicitly requested to.
@@ -26,7 +27,7 @@
 - Always commit and push every change to the branch being worked on. Never leave anything uncommitted or unpushed in the local environment.
 
 ## Requirements Management
-Requirements must be managed in a `REQUIREMENTS.md` file at the project root. Create it if it doesn't exist, and use the corresponding skill to maintain it.
+Requirements must be managed in `documentation/REQUIREMENTS.md`. Create it if it doesn't exist, and use the corresponding skill to maintain it.
 
 ## Pull requests
 - Never close developers comments when answering them, the developer must be able to see them open, see your answer and choose whether they want to close it or not.

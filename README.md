@@ -19,7 +19,7 @@ Working with Claude Code across multiple repositories, the same setup kept getti
 - `skills/prototype/` builds throwaway code to answer a design question about logic or UI.
 - `skills/retro/` reviews the current session and proposes rules, checks, pointers or skill fixes so the next one goes better.
 - `skills/wizard/` guides you through steps only you can do (dashboards, accounts, secrets) as a short numbered list.
-- `skills/tdd/` guides test-first development: what a good test is, where it goes and how to mock.
+- `skills/tdd/` guides test-driven development: the red-green-refactor loop, what a good test is, where it goes and how to mock.
 - `skills/pr/` is the template for PR descriptions: summary, evidence and merge danger.
 - `skills/grill-with-docs/`, `skills/prototype/`, `skills/pr/`, `skills/tdd/`, `skills/writing-for-agents/`, `skills/retro/`, `skills/wizard/` and `skills/domain-modeling/` are adapted and condensed from [mattpocock/skills](https://github.com/mattpocock/skills).
 - Nothing here edits the host repository's `CLAUDE.md` or `AGENTS.md`.

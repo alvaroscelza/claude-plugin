@@ -1,6 +1,6 @@
 ---
 name: tdd
-description: Test-driven development. Use when building features or fixing bugs test-first, or writing integration tests.
+description: Test-driven development. Use when building features, fixing bugs, or writing tests.
 ---
 
 Use the terms in `documentation/GLOSSARY.md` for test names, and respect the ADRs in the area you touch.
